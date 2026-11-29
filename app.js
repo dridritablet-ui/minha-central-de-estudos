@@ -12,14 +12,14 @@ function populateSubjects(){ $("subject-grid").innerHTML=SUBJECTS.map((s,i)=>`<b
 $("subject-grid").addEventListener("click",e=>{
   const b=e.target.closest("[data-subject]");
   if(!b)return;
-  if(b.dataset.subject==="Português"){s==="Português"||s==="Matemática"||s==="História"?"Abrir plataforma":"Em andamento"
+
+  if(b.dataset.subject==="Português"){
     window.location.href="https://dridritablet-ui.github.io/portugues-em-construcao/";
   }else if(b.dataset.subject==="Matemática"){
     window.location.href="https://dridritablet-ui.github.io/matematica-em-construcao/";
-    if(window.iniciarMatematica) window.iniciarMatematica();
-}else if(b.dataset.subject==="História"){
+  }else if(b.dataset.subject==="História"){
     window.location.href="https://dridritablet-ui.github.io/historia-em-construcao./";
-}else{
+  }else{
     alert("Esta disciplina está em andamento. A área será desenvolvida em uma próxima etapa.");
   }
 });
